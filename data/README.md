@@ -4,11 +4,11 @@ Dataset lengkap **tidak** disimpan di repo ini. Repo hanya berisi `sample/` (≤
 
 ## Ringkasan
 
-- Tautan folder Google Drive (akses terbatas): [isi: https://drive.google.com/drive/folders/...]
-- Jumlah citra: [isi]
-- Foto sendiri per anggota: [isi: mis. andi 20, budi 15, ...]
-- Sumber data tambahan dan lisensinya: [isi, atau "tidak ada"]
-- Jumlah baris anotasi: [isi]
+- Tautan folder Google Drive (akses terbatas): https://drive.google.com/drive/folders/1j3y_2pCJ7KSMhcI_rBl74mjH10rxnl4p?usp=drive_link
+- Jumlah citra: 200
+- Foto sendiri per anggota: Rama : 15 David : 15 Gilang : 15 Caca : 155 
+- Sumber data tambahan dan lisensinya: 
+- Jumlah baris anotasi: 201
 - Cara pengambilan foto (perangkat, waktu, lokasi umum): [isi]
 
 ## Anotasi
