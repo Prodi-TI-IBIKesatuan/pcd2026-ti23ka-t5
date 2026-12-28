@@ -53,4 +53,6 @@ Tuliskan setiap kode, model, dataset, atau bantuan AI yang dipakai beserta sumbe
 
 | Yang dipakai | Sumber | Dipakai untuk |
 | --- | --- | --- |
-| [isi] | [isi] | [isi] |
+| CLIP ViT-B/32 (bobot OpenAI, lisensi MIT) | https://github.com/openai/CLIP | Metode modern (embedding citra) |
+| open_clip | https://github.com/mlfoundations/open_clip | Memuat model CLIP |
+| Claude (AI, Anthropic) | https://claude.ai | Bantuan menulis kode notebook 03 |
